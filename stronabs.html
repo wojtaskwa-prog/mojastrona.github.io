@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salon Fizjoterapii</title>
+  <style>
+    body 
+    {font-family: Arial, sans-serif; 
+        margin:0; padding:0; 
+        line-height:1.6;
+        background:white; color: black;}
+
+    header, footer 
+    {background-color: gray; 
+        color:aliceblue; 
+        padding:1rem; 
+        text-align:center;}
+
+    nav a 
+    {
+        margin:0 10px; 
+        color:white; 
+        text-decoration:none; 
+        font-weight:bold;}
+
+    .container 
+    {max-width:900px; 
+        margin:0 auto; 
+        padding:1rem;}
+
+    h1, h2 
+    {
+        color:forestgreen;
+
+    }
+
+    .services, .team 
+    {display:grid; 
+        grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+         gap:1rem;}
+
+    .card 
+    {background:white; 
+        padding:1rem; border-radius:8px; 
+        box-shadow:0 2px 5px black
+    }
+
+    form input, form textarea, form button 
+    {width:100%;
+         padding:10px;
+          margin-bottom:10px; 
+          border:1px solid gainsboro; 
+          border-radius:5px;
+        }
+
+    form button 
+    {background:forestgreen;
+         color:gainsboro; border:none;
+          cursor:pointer;
+        }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Salon Fizjoterapii</h1>
+    <nav>
+      <a href="#uslugi">Usługi</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="uslugi">
+      <h2>Usługi</h2>
+      <div class="services">
+        <div class="card">
+          <h3>Terapia manualna</h3>
+          <p>Pomoc przy bólach kręgosłupa i stawów.</p>
+        </div>
+        <div class="card">
+          <h3>Rehabilitacja pourazowa</h3>
+          <p>Powrót do sprawności po urazach i operacjach.</p>
+        </div>
+        <div class="card">
+          <h3>Fizjoterapia</h3>
+          <p>Laser, ultradźwięki i elektroterapia.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="o-nas">
+      <h2>O nas</h2>
+      <p>Oferujemy profesjonalną opiekę fizjoterapeutyczną. Każdy pacjent otrzymuje indywidualny plan terapii dostosowany do potrzeb.</p>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <p><strong>Adres:</strong> Poznań</p>
+      <p><strong>Telefon:</strong> <a href="tel:+48123123123">+48 123 123 123</a></p>
+      <p><strong>E-mail:</strong> <a href="gmail@gmail.com">gmail@gmail.com</a></p>
+      <form>
+        <input type="text" placeholder="Imię i nazwisko" required>
+        <input type="email" placeholder="Twój e-mail" required>
+        <textarea rows="3" placeholder="Wiadomość" required></textarea>
+        <button type="submit">Wyślij</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Salon Fizjoterapii</p>
+  </footer>
+</body>
+</html>
